@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Student Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Student Task Manager</h1>
+
+        <h3 id="taskCount">Total Tasks: 0</h3>
+
+        <p>Manage your daily tasks efficiently.</p>
+        <select id="category">
+    <option>Daily</option>
+    <option>Important</option>
+    <option>Very Important</option>
+    <option>Later</option>
+</select>
+        <input type="text"
+               id="taskInput"
+               placeholder="Enter task">
+
+        <button id="addBtn">+</button>
+
+        <button id="clearBtn">Clear Tasks</button>
+
+        <ul id="taskList"></ul>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+
